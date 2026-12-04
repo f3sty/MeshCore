@@ -67,7 +67,7 @@ public:
   int16_t setFrequency(float freq) override {
     // The chip is dual band, but this board's RF frontend is 2.4 GHz only.
     if (freq < 2400.0f || freq > 2500.0f) return RADIOLIB_ERR_INVALID_FREQUENCY;
-    return CustomLR1121::setFrequency(freq);
+    return LR1121::setFrequency(freq);
   }
 
   int16_t setOutputPower(int8_t power) override {
